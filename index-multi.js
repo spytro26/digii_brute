@@ -5,8 +5,8 @@ const https = require('https');
 
 const CONFIG = {
 
-    MIN_OTP: 200000,
-    MAX_OTP: 250000,
+    MIN_OTP: 100000,
+    MAX_OTP: 999999,
 
 
 
