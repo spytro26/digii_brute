@@ -155,3 +155,5 @@ Each process works independently and sequentially through its assigned range. Wh
 
 - Verify phone number and API endpoint are correct
 - OTP may have expired or changed
+  ## Reccomendation
+-  start with 50 process from ascending and 50 from descending from another machine in such case cloudflare will not be able to detect and we can acess account of any user withing a hour without getting into eyes . 
