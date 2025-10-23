@@ -1,0 +1,40 @@
+{
+  "name": "5o",
+  "version": "1.0.0",
+  "description": "Multi-process OTP brute force tool",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:api": "node test-api.js",
+    "start": "node index.js",
+    "multi": "node index-multi.js",
+    "multi:asc": "DIRECTION=asc node index-multi.js",
+    "multi:desc": "DIRECTION=desc node index-multi.js",
+    "multi:50": "PROCESSES=50 node index-multi.js",
+    "multi:100": "PROCESSES=100 node index-multi.js",
+    "multi:250": "PROCESSES=250 node index-multi.js",
+    "multi:asc:50": "DIRECTION=asc PROCESSES=50 node index-multi.js",
+    "multi:desc:50": "DIRECTION=desc PROCESSES=50 node index-multi.js",
+    "multi:asc:100": "DIRECTION=asc PROCESSES=100 node index-multi.js",
+    "multi:desc:100": "DIRECTION=desc PROCESSES=100 node index-multi.js",
+    "multi:asc:250": "DIRECTION=asc PROCESSES=250 node index-multi.js",
+    "multi:desc:250": "DIRECTION=desc PROCESSES=250 node index-multi.js",
+    "multi:slow": "DELAY_MS=500 node index-multi.js",
+    "multi:fast": "DELAY_MS=50 node index-multi.js",
+    "multi:max": "DELAY_MS=0 node index-multi.js",
+    "multi:desc:10": "DIRECTION=desc PROCESSES=10 DELAY_MS=200 node index-multi.js",
+    "multi:asc:10": "DIRECTION=asc PROCESSES=10 DELAY_MS=200 node index-multi.js",
+    "multi:conservative": "PROCESSES=50 DELAY_MS=200 node index-multi.js",
+    "multi:aggressive": "PROCESSES=100 DELAY_MS=50 node index-multi.js",
+    "multi:maximum": "PROCESSES=100 DELAY_MS=0 node index-multi.js",
+    "multi:extreme": "PROCESSES=250 DELAY_MS=50 node index-multi.js",
+    "multi:ultra": "PROCESSES=250 DELAY_MS=0 node index-multi.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
